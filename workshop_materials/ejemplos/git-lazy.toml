@@ -1,0 +1,15 @@
+# Ejemplo de Comando Personalizado: Git Lazy
+# Guarda este archivo en: .gemini/commands/git/lazy.toml
+# (Tendrás que crear las carpetas si no existen)
+
+description = "Genera un commit message basado en los cambios y hace el commit automáticamente"
+
+prompt = """
+Actúa como un desarrollador senior.
+1. Revisa los cambios actuales en el repositorio usando `git diff`.
+2. Genera un mensaje de commit convencional (ej: 'feat: ...', 'fix: ...') corto y descriptivo.
+3. Ejecuta el comando `git commit -am "mensaje generado"`.
+4. Muestra el mensaje que usaste.
+
+NO preguntes confirmación para cada paso, solo hazlo.
+"""
